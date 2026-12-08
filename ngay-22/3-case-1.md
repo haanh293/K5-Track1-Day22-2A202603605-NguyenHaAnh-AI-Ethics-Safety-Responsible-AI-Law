@@ -1,4 +1,4 @@
-# 3 · Case study 1 — <!-- Điền tên case -->
+# 3 · Case study 1 — iTutorGroup dùng phần mềm tuyển dụng tự động loại ứng viên lớn tuổi (vụ kiện EEOC)
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -6,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | iTutorGroup (gồm 3 công ty liên kết: iTutorGroup, Inc., Shanghai Ping'An Intelligent Education Technology Co., Ltd., và Tutor Group Limited) · phần mềm tuyển dụng trực tuyến sàng lọc hồ sơ ứng viên gia sư (`tutor application software`) [1][2] |
+| 2. Thời gian, địa điểm / bối cảnh | Phần mềm tự động loại hồ sơ diễn ra năm 2020; EEOC khởi kiện ngày 05/05/2022 tại Tòa án Quận Đông New York (Mỹ) và công bố thỏa thuận hòa giải ngày 11/09/2023 · bối cảnh tuyển dụng gia sư tiếng Anh làm việc từ xa tại Mỹ để dạy học sinh tại Trung Quốc [1][2] |
+| 3. AI được dùng để làm gì | Tiếp nhận, sàng lọc và tự động xét duyệt hoặc từ chối hồ sơ ứng viên gia sư nộp trực tuyến dựa trên thông tin hồ sơ (bao gồm tuổi/ngày sinh và giới tính) [1][2] |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | **Sự cố đã xảy ra (bị khởi kiện và dàn xếp):** theo đơn kiện của EEOC, iTutorGroup lập trình phần mềm tuyển dụng tự động từ chối ứng viên nữ từ 55 tuổi trở lên và ứng viên nam từ 60 tuổi trở lên vì lý do tuổi tác, vi phạm Đạo luật Chống Phân biệt Tuổi tác trong Việc làm (ADEA) của Mỹ; vụ kiện kết thúc bằng sắc lệnh đồng thuận buộc bồi thường và áp đặt lệnh cấm yêu cầu ngày sinh cũng như cấm phân biệt tuổi/giới nếu tuyển dụng lại tại Mỹ [1][2] |
+| 5. Số liệu có nguồn | `55 tuổi trở lên` (ngưỡng tuổi tự động loại với ứng viên nữ) và `60 tuổi trở lên` (ngưỡng tuổi tự động loại với ứng viên nam), áp dụng trong tuyển dụng năm 2020 [1][2] <br>`Hơn 200` ứng viên đủ điều kiện tại Mỹ bị từ chối việc làm vì tuổi tác, theo cáo buộc năm 2022 và thông cáo hòa giải năm 2023 [1][2] <br>`$365,000` tổng số tiền bồi thường theo sắc lệnh đồng thuận để phân bổ cho các ứng viên bị tự động loại vì tuổi tác [1] |
+| 6. Nguồn | [1] "iTutorGroup to Pay $365,000 to Settle EEOC Discriminatory Hiring Suit" · U.S. Equal Employment Opportunity Commission (EEOC) · 11/09/2023 · https://www.eeoc.gov/newsroom/itutorgroup-pay-365000-settle-eeoc-discriminatory-hiring-suit <br>[2] "EEOC Sues iTutorGroup for Age Discrimination" · U.S. Equal Employment Opportunity Commission (EEOC) · 05/05/2022 · https://www.eeoc.gov/newsroom/eeoc-sues-itutorgroup-age-discrimination |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận:** EEOC khởi kiện iTutorGroup ngày 05/05/2022 với cáo buộc phần mềm ứng tuyển năm 2020 được lập trình tự động loại ứng viên nữ từ 55 tuổi và nam từ 60 tuổi, khiến hơn 200 ứng viên đủ điều kiện tại Mỹ bị loại; hai bên đạt sắc lệnh đồng thuận trị giá `$365,000` công bố ngày 11/09/2023 kèm yêu cầu đào tạo nhân sự tuyển dụng, ban hành chính sách chống phân biệt đối xử và lệnh cấm hỏi ngày sinh khi tuyển dụng tại Mỹ [1][2]. <br>**Nhận định của tôi:** Việc tự động loại hồ sơ ngay khi nhận dữ liệu tuổi mà không có bước rà soát của con người hoặc kiểm tra tuân thủ pháp luật đã nhân rộng hành vi phân biệt đối xử trên hàng trăm hồ sơ trong thời gian ngắn; doanh nghiệp đặt trụ sở ngoài Mỹ vẫn chịu trách nhiệm pháp lý đầy đủ khi công cụ tuyển dụng tự động loại lao động tại Mỹ. <br>**Chưa có bằng chứng:** (1) Hai thông cáo EEOC chỉ gọi hệ thống là phần mềm ứng tuyển (`tutor application software` / `online recruitment software`), không công bố hệ thống có dùng machine learning hay chỉ dùng quy tắc lập trình cứng; (2) Nguồn không công bố tổng số hồ sơ nộp vào năm 2020 hay tổng số ứng viên lớn tuổi nộp đơn để tính tỷ lệ bị loại; (3) Vụ việc kết thúc bằng hòa giải nên thông cáo không nêu mức bồi thường cụ thể từng cá nhân hay liệu có ứng viên dưới ngưỡng tuổi bị ảnh hưởng bởi lỗi khác không. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Thời điểm ứng viên gia sư tại Mỹ nộp đơn trực tuyến (kèm thông tin ngày sinh và giới tính) và phần mềm của iTutorGroup tự động loại hồ sơ ngay lập tức **trước khi** chuyên viên tuyển dụng xem xét năng lực [1][2] |
+| 2. Stakeholder bị ảnh hưởng | Ứng viên gia sư nữ từ 55 tuổi và nam từ 60 tuổi tại Mỹ (không trực tiếp vận hành phần mềm nhưng là người chịu hại chính); gia đình/người phụ thuộc của các ứng viên bị loại; nhân sự tham gia tuyển dụng của iTutorGroup; ba công ty thuộc iTutorGroup [1][2] |
+| 3. Failure mode | **Thiên lệch (Bias / fairness)** — có căn cứ: phần mềm được lập trình tự động loại ứng viên nữ từ 55 tuổi và nam từ 60 tuổi dựa trên tuổi tác và đặt ngưỡng khác nhau giữa nam và nữ [1][2]. <br>**Không chuyển người (Escalation failure)** — có căn cứ từ mô tả: hệ thống tự động loại thẳng (`automatically reject`) hơn 200 ứng viên đủ điều kiện thay vì chuyển hồ sơ cho người tuyển dụng xem xét theo năng lực [1][2] |
+| 4. Layer bắt đầu lỗi | Chưa đủ dữ liệu về kiến trúc kỹ thuật nội bộ. Giả thuyết: lỗi bắt đầu ở lớp **Safety system** (thiếu rào chắn kiểm soát tuân thủ luật chống phân biệt tuổi/giới) kết hợp với lớp **System message / logic cấu hình sàng lọc** và **Giao diện (UX)** thu thập ngày sinh ngay bước ứng tuyển, vì nguồn [1][2] mô tả công ty "lập trình phần mềm ứng tuyển để tự động loại" theo ngưỡng 55/60 tuổi và sắc lệnh đồng thuận phải cấm yêu cầu ngày sinh ứng viên; chưa có dữ liệu xác nhận lỗi bắt nguồn từ lớp Model machine learning |
+| 5. Harm xảy ra là gì? | **Ứng viên nữ >= 55 và nam >= 60 tuổi:** mất cơ hội việc làm và thu nhập dù đủ điều kiện (đã xảy ra theo cáo buộc được dàn xếp cho hơn 200 ứng viên) và bị phân biệt đối xử theo tuổi/giới (đã xảy ra) [1][2]. <br>**Gia đình/người phụ thuộc của ứng viên:** ảnh hưởng thu nhập hộ gia đình (nguy cơ gián tiếp, nguồn không đo lường). <br>**Nhân sự tuyển dụng của iTutorGroup:** vận hành quy trình trái luật và chịu nghĩa vụ đào tạo bắt buộc nếu tuyển dụng lại tại Mỹ (đã xác lập trong sắc lệnh) [1]. <br>**iTutorGroup:** thiệt hại tài chính trực tiếp `$365,000`, chịu chế tài pháp lý/lệnh cấm và tổn hại uy tín (đã xảy ra) [1] |
+| 6. Harm lens | Opportunity loss (mất cơ hội việc làm) · Dignity loss (tổn hại phẩm giá do phân biệt tuổi tác và giới tính) · Financial loss (mất thu nhập của ứng viên; chi phí bồi thường của doanh nghiệp) |
+| 7. Severity | **Cao:** thông cáo EEOC [1][2] nêu rõ hơn 200 ứng viên đủ điều kiện bị tước cơ hội việc làm chỉ vì tuổi tác, vi phạm luật liên bang ADEA, dẫn tới khoản bồi thường `$365,000` và các lệnh cấm tuyển dụng phân biệt đối xử [1] |
+| 8. Scale | **Hơn 200 ứng viên** đủ điều kiện tại Mỹ bị tự động từ chối việc làm trong đợt tuyển dụng năm 2020 [1][2] |
+| 9. Probability | Chưa đủ dữ liệu để đánh giá |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá |
+| 11. Vì sao? | **Severity** chấm Cao vì nguồn [1][2] xác nhận hậu quả chạm trực tiếp đến cơ hội việc làm trái luật liên bang ADEA và phát sinh khoản bồi thường `$365,000`. **Scale** có con số cụ thể là hơn 200 ứng viên đủ điều kiện tại Mỹ bị loại [1][2]. **Probability** và **Frequency** ghi `Chưa đủ dữ liệu để đánh giá` vì cả [1] và [2] không công bố tổng số đơn ứng tuyển năm 2020 để tính tỷ lệ bị loại trên tổng ứng viên, cũng như không nêu số lượt từ chối theo khoảng thời gian cụ thể (ngày/tuần/tháng) để đo tần suất |

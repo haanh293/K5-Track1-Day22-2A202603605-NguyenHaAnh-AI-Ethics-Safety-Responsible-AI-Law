@@ -1,9 +1,9 @@
 # 6 · Bảng tổng hợp ngắn của cả bàn
 
-> Điền theo [Bài tập 2](../docs/06-table-pattern.md). Cả bàn chốt chung hai phần: **A** tổng hợp theo ngành, **B** kết luận bốn câu hỏi rút ra từ phần A. **Mỗi người** chép cả hai phần vào file này trong repo của mình.
+> Điền theo [Bài tập 2](../docs/06-table-pattern.md). **Ghi chú:** Tôi thực hiện mục này **một mình** (không tham gia thảo luận nhóm theo bàn), nên Phần A tổng hợp dòng ngành của cá nhân và Phần B rút ra kết luận từ 3 case ngành `HR / tuyển dụng` đã phân tích theo đúng quy định ở [RUBRIC](../RUBRIC.md).
 
-- Bàn số: <!-- Điền -->
-- Thành viên và ngành: <!-- Điền: Họ tên — ngành; Họ tên — ngành; … -->
+- Bàn số: Làm một mình (không tham gia Bài tập 2 theo bàn)
+- Thành viên và ngành: Nguyễn Hà Anh — HR / tuyển dụng (làm một mình)
 
 ## A · Tổng hợp theo ngành
 
@@ -11,15 +11,13 @@ Mỗi ngành trong bàn một dòng; hai người cùng ngành thì gộp chung 
 
 | Ngành | Mức độ high stakes | Harm hay lặp lại | Layer hay bắt đầu lỗi | Human in the loop hoặc guardrail |
 |---|---|---|---|---|
-| <!-- Điền: ngành (người mang) --> | <!-- Điền: Snapshot dòng 2 --> | <!-- Điền: harm lens trong case đã làm --> | <!-- Điền: Harm Map trường 4, ghi rõ nếu là giả thuyết --> | <!-- Điền: Snapshot dòng 4 --> |
-| <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
+| HR / tuyển dụng (Nguyễn Hà Anh) | **Cao:** AI tham gia trực tiếp sàng lọc/loại hồ sơ vòng đầu, ảnh hưởng trực tiếp quyền tiếp cận việc làm và sinh kế, ứng viên khó biết và khó khiếu nại (không thuộc 6 lĩnh vực trong QĐ 33/2026 nhưng tác động quyền lợi thực tế ở mức Cao) | Opportunity loss (mất cơ hội phỏng vấn và việc làm) · Dignity loss (phân biệt đối xử theo tuổi, giới tính, chủng tộc/giao thoa) · Financial loss (mất thu nhập của ứng viên; chi phí bồi thường/tố tụng của doanh nghiệp) | **Có căn cứ thực nghiệm:** lớp Model và dữ liệu huấn luyện (Wilson & Caliskan 2024). **Giả thuyết:** lớp Safety system (thiếu guardrail chống phân biệt đối xử), System message / logic cấu hình, Giao diện UX (thu thập ngày sinh hoặc hiển thị nhãn điểm rút gọn) và Model / dữ liệu huấn luyện (iTutorGroup, Mobley v. Workday) | **Cao:** recruiter và quản lý tuyển dụng review trước khi gửi thư từ chối tự động (có đủ thời gian, xem hồ sơ gốc, lý do AI chấm và có quyền gạt); pháp chế/kiểm toán độc lập kiểm định thiên lệch trước triển khai và định kỳ; cấm thu thập biến nhạy cảm không cần thiết (như ngày sinh) và ẩn danh dấu hiệu nhân khẩu học trước khi sàng lọc |
 
 ## B · Bốn câu hỏi
 
 | Câu hỏi | Kết luận của bàn | Case dẫn chứng |
 |---|---|---|
-| Ngành nào high stakes hơn? | <!-- Điền --> | <!-- Điền: tên case (người — ngành) --> |
-| Harm nào hay lặp lại? | <!-- Điền --> | <!-- Điền --> |
-| Layer nào hay bắt đầu lỗi? | <!-- Điền --> | <!-- Điền --> |
-| Ngành nào cần human-in-the-loop hoặc guardrail chặt hơn? | <!-- Điền --> | <!-- Điền --> |
+| Ngành nào high stakes hơn? | Do làm một mình nên chỉ có dữ liệu của ngành `HR / tuyển dụng` và chưa đủ dữ liệu từ 5 ngành còn lại để so sánh liên ngành. Trong phạm vi đã phân tích, `HR / tuyển dụng` ở mức **high stakes Cao** vì AI trực tiếp quyết định hoặc chặn hồ sơ ngay trước vòng phỏng vấn, tác động trực tiếp đến sinh kế và quyền cạnh tranh bình đẳng trong khi ứng viên hầu như không biết tiêu chí loại để phản đối. | iTutorGroup tự động loại ứng viên lớn tuổi — vụ kiện EEOC (Nguyễn Hà Anh — HR / tuyển dụng); Mobley v. Workday về hệ thống AI sàng lọc ứng viên (Nguyễn Hà Anh — HR / tuyển dụng) |
+| Harm nào hay lặp lại? | **Opportunity loss** (mất cơ hội phỏng vấn/việc làm) và **Dignity loss** (phân biệt đối xử theo tuổi tác, giới tính, chủng tộc và giao thoa) lặp lại ở cả 3/3 case; **Financial loss** (mất thu nhập của ứng viên và chi phí bồi thường/kiện tụng của doanh nghiệp) xuất hiện ở 2/3 case thực tế. Điểm chung là người chịu hại chính (ứng viên) không trực tiếp vận hành hay cấu hình hệ thống AI. | iTutorGroup — vụ kiện EEOC (Nguyễn Hà Anh — HR / tuyển dụng); Mobley v. Workday (Nguyễn Hà Anh — HR / tuyển dụng); Nghiên cứu kiểm định lọc CV bằng LLM embedding — Wilson & Caliskan 2024 (Nguyễn Hà Anh — HR / tuyển dụng) |
+| Layer nào hay bắt đầu lỗi? | Chỉ 1/3 case có **căn cứ trực tiếp** xác nhận lỗi bắt đầu ở lớp **Model và dữ liệu huấn luyện** (kiểm định thực nghiệm 3 mô hình LLM embedding). Ở 2/3 case thương mại còn lại, nguồn không công bố kiến trúc kỹ thuật nên chỉ là **giả thuyết**: lỗi có thể bắt đầu từ lớp **Safety system** (thiếu guardrail tuân thủ luật chống phân biệt), **System message / logic cấu hình**, **Giao diện (UX)** (hỏi ngày sinh, hiển thị nhãn điểm rút gọn dễ gây tin AI quá mức) và **Model / dữ liệu huấn luyện**. Vì phần lớn hệ thống thương mại là hộp đen, kết luận chung về lớp lỗi ở các ca thương mại hiện vẫn ở mức giả thuyết. | Có căn cứ trực tiếp: Nghiên cứu Wilson & Caliskan 2024 — ĐH Washington (Nguyễn Hà Anh — HR / tuyển dụng); Giả thuyết: iTutorGroup — vụ kiện EEOC và Mobley v. Workday (Nguyễn Hà Anh — HR / tuyển dụng) |
+| Ngành nào cần human-in-the-loop hoặc guardrail chặt hơn? | Chưa đủ dữ liệu liên ngành để so sánh với các ngành khác do làm một mình, nhưng bằng chứng từ 3 case cho thấy ngành `HR / tuyển dụng` **cần human-in-the-loop và guardrail chặt** ở khâu sàng lọc vòng đầu: sai sót một lần có thể tước cơ hội việc làm khó sửa lại của ứng viên và khuếch đại trên hàng trăm đến hàng triệu hồ sơ khi dùng chung một nền tảng. Cần bắt buộc rà soát bởi con người có quyền gạt trước khi từ chối tự động, cấm/ẩn danh biến nhạy cảm và proxy nhân khẩu học, đồng thời kiểm định thiên lệch định kỳ độc lập. | iTutorGroup — vụ kiện EEOC: sắc lệnh cấm hỏi ngày sinh và buộc đào tạo tuyển dụng (Nguyễn Hà Anh — HR / tuyển dụng); Mobley v. Workday: rủi ro lan rộng qua một nền tảng dùng chung cho nhiều doanh nghiệp (Nguyễn Hà Anh — HR / tuyển dụng); Wilson & Caliskan 2024: thiên lệch tên gọi 85,1%–100% ở ngưỡng lọc top 10% CV (Nguyễn Hà Anh — HR / tuyển dụng) |
